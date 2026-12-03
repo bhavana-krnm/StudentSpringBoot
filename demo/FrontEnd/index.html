@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="form-box">
+            <h2>Add / Update Student</h2>
+
+            <input type="number" id="id" placeholder="Student ID">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="number" id="age" placeholder="Student Age">
+            <input type="text" id="department" placeholder="Department">
+
+            <button onclick="addStudent()">POST - Add</button>
+            <button onclick="updateStudent()">PUT - Update</button>
+            <button onclick="clearForm()">Clear</button>
+        </div>
+
+        <div class="data-box">
+            <h2>Student Details</h2>
+
+            <button onclick="getStudents()">GET - View Students</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable"></tbody>
+            </table>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
